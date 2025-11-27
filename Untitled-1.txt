@@ -1,0 +1,5 @@
+● --> [Entrer identifiant et mot de passe]
+    --> [Vérifier les informations]
+        --> ◇ (Infos correctes ?)
+            Oui --> [Afficher page principale] --> ⦿
+            Non --> [Afficher erreur] --> ⦿
